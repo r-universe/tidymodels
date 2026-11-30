@@ -1,8 +1,0 @@
-[
-  {
-    "package": "dials",
-    "url": "https://github.com/tidymodels/dials",
-    "via": ["bonsai"],
-    "from": "bonsai"
-  }
-]
