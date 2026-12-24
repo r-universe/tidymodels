@@ -96,6 +96,9 @@
 [submodule "probably"]
 	path = probably
 	url = https://github.com/tidymodels/probably
+[submodule "rbe"]
+	path = rbe
+	url = https://github.com/tidymodels/rbe
 [submodule "recipes"]
 	path = recipes
 	url = https://github.com/tidymodels/recipes
